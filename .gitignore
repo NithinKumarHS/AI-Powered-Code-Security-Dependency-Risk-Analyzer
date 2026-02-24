@@ -1,0 +1,60 @@
+# # Environment files
+# .env
+# .env.local
+# .env.development
+# .env.production
+
+# # Node modules
+# node_modules/
+
+# # Python
+# __pycache__/
+# *.pyc
+# venv/
+# .env/
+
+# # Logs
+# logs/
+# *.log
+
+# # Build folders
+# dist/
+# build/
+
+# # OS files
+# .DS_Store
+# Thumbs.db
+
+
+
+# =========================
+# ENV FILES (PROTECT KEYS)
+# =========================
+.env
+*.env
+
+# =========================
+# NODE
+# =========================
+node_modules/
+build/
+dist/
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.pyc
+venv/
+.env/
+
+# =========================
+# CVE CACHE (VERY LARGE)
+# =========================
+ai-security-analyzer/data/cve_cache/
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+.export-results {
+  margin-top: var(--spacing-lg);
+}
+
+.export-controls {
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: center;
+}
+
+.export-select {
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.export-select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.export-select option {
+  background: var(--bg-secondary);
+}
